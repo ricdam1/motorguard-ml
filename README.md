@@ -1,5 +1,6 @@
 # ⚙️ MotorGuard — Predictive Maintenance for Industrial Motors
 
+![MotorGuard app](picture.png)
 An end-to-end machine learning system that classifies the health status
 of industrial motors in real time using operational sensor data.
 
@@ -109,8 +110,8 @@ motorguard/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ricdam1/motorguard.git
-cd motorguard
+git clone https://github.com/ricdam1/motorguard-ml.git
+cd motorguard-ml
 ```
 
 ### 2. Create virtual environment
